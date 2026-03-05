@@ -7,7 +7,7 @@ import { Plus, Minus, CheckCircle2, XCircle, ArrowDown } from "lucide-react";
 import ContactButtons from "@/components/ContactButtons";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
-const profileImg = "/ud-profile.png";
+const profileImg = "/pic.jpg";
 
 export default function PortfolioPage() {
     return (
